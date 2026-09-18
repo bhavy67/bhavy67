@@ -2,35 +2,29 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=F97316&center=true&vCenter=true&width=650&lines=Browser+fingerprints+don%27t+lie.;60%2B+tools.+Zero+backend.;Ship.+Iterate.+Repeat.;Full-stack+with+a+frontend+soul.;Building+tools+devs+actually+use.;It%27s+not+a+bug%2C+it%27s+undocumented+behavior.;One+more+console.log%E2%80%A6;Privacy-first.+Always." alt="Typing SVG" />
 
-<h1>Bhavy Ladani</h1>
-<h3>Software Developer &nbsp;·&nbsp; India 🇮🇳</h3>
+## 👋 About Me
 
-<p>
-  <a href="https://bhavyladani.in/"><img src="https://img.shields.io/badge/Portfolio-F97316?style=for-the-badge&logo=vercel&logoColor=white"/></a>&nbsp;
-  <a href="https://linkedin.com/in/bhavyladani"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>&nbsp;
-  <a href="mailto:bhavy.ladani6701@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>
+I am a **Software Engineer** focused on building scalable systems for complex products.
 
-<img src="https://komarev.com/ghpvc/?username=bhavy67&style=flat-square&color=F97316" alt="Profile Views"/>
+My work has involved enterprise applications, reusable architecture, large data, real-time workflows, performance optimization, production debugging, and modernizing legacy systems.
 
-</div>
+I enjoy understanding **why a system behaves the way it does**, finding the real bottleneck, and designing simpler ways to solve complex problems.
+
+Currently exploring the intersection of **Software Engineering, AI and Data**.
 
 ---
 
-### ⚡ About Me
+## ⚡ What I Work On
 
-I'm a **Frontend-focused Software Engineer** with experience building production applications using React, Angular, TypeScript and modern web technologies.
-
-I enjoy working on problems where **performance, architecture, scalability and user experience** come together.
-
-My experience includes reusable frontend architecture, large-data interfaces, real-time applications, performance optimization, production debugging, and modernizing legacy applications.
-
-Currently exploring the intersection of **Software Engineering, Data and AI**.
-
-- 🔭 Currently building &nbsp;→&nbsp; **Figuring out one at a time...**
-- 🧠 Interests &nbsp;→&nbsp; privacy tech, developer tooling, full-stack web apps
-- 📍 Based in &nbsp;→&nbsp; India 🇮🇳
-- 📫 Reach me &nbsp;→&nbsp; **bhavy.ladani6701@gmail.com**
+Scalable Enterprise Systems
+Software Architecture
+Performance Engineering
+Large Data & Complex Workflows
+Real-time Systems
+System Design
+Production Debugging
+Application Modernization
+AI & Data
 
 ---
 
