@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="414" viewBox="0 0 900 414" role="img" aria-label="Experience">
+<title>Experience</title>
+<desc>Anblicks, Software Engineer 2 (Jun 2024 to present). WebOccult Technologies, Software Developer 1 (Aug 2022 to May 2024).</desc>
+<defs>
+<style>
+text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:'SF Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}}
+@keyframes fadeIn{from{opacity:0}}
+@keyframes pop{from{opacity:0;transform:scale(.6)}}
+@keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(26px,-18px)}}
+@keyframes float2{0%,100%{transform:translate(0,0)}50%{transform:translate(-30px,16px)}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes cycle{0%{opacity:0;transform:translateY(8px)}4%,22%{opacity:1;transform:translateY(0)}27%,100%{opacity:0;transform:translateY(-6px)}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes orbit{to{stroke-dashoffset:-1}}
+@keyframes sweep{from{transform:translateX(-300px)}to{transform:translateX(900px)}}
+@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes type{from{width:0}}
+@keyframes wave{to{transform:translateX(-450px)}}
+.fu{animation:fadeUp .7s cubic-bezier(.2,.7,.2,1) both}
+.fi{animation:fadeIn .8s ease both}
+.pop{animation:pop .45s cubic-bezier(.2,.9,.3,1.3) both;transform-box:fill-box;transform-origin:center}
+.blink{animation:blink 1.1s steps(1) infinite}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+.type{animation:type 1s steps(20,end) both}
+@media (prefers-reduced-motion: reduce){
+  *{animation:none!important}
+  .cyc{opacity:0} .cyc.first{opacity:1}
+  .draw{stroke-dasharray:none!important}
+}
+</style>
+
+</defs>
+<rect x=".5" y=".5" width="899" height="413" rx="14" fill="#111827" stroke="#243044"/>
+<path class="draw" d="M40 50 V232" stroke="#243044" stroke-width="2" fill="none" stroke-dasharray="600" stroke-dashoffset="600" style="animation:draw 1.2s ease .2s forwards"/>
+
+<g class="pop" style="animation-delay:0.00s"><circle cx="40" cy="38" r="9" fill="#0b0f19" stroke="#f97316" stroke-width="3"/><circle cx="40" cy="38" r="3.5" fill="#f97316" class="pulse"/></g>
+<text class="fu" x="76" y="44" font-size="19" font-weight="700" fill="#e5e7eb" style="animation-delay:0.05s">Software Engineer 2 <tspan fill="#f97316">@ Anblicks</tspan></text>
+<text class="m fu" x="872" y="43" font-size="12.5" fill="#8b98ad" text-anchor="end" style="animation-delay:0.10s">Jun 2024 — Present</text>
+<text class="m fu" x="76" y="68" font-size="12" fill="#8b98ad" style="animation-delay:0.15s">TypeScript · Node.js · Python · SQL · Angular 17 · React · RxJS · Microfrontends</text>
+<text class="fu" x="76" y="98" font-size="14" fill="#cbd5e1" style="animation-delay:0.25s"><tspan fill="#f97316">▸ </tspan>Tax &amp; pricing engine for automotive dealer-management software</text>
+<text class="fu" x="76" y="123" font-size="14" fill="#cbd5e1" style="animation-delay:0.35s"><tspan fill="#f97316">▸ </tspan>Inventory data layer serving hundreds of thousands of vehicle records</text>
+<text class="fu" x="76" y="148" font-size="14" fill="#cbd5e1" style="animation-delay:0.45s"><tspan fill="#f97316">▸ </tspan>Configuration-driven dynamic form framework reused across 7 modules</text>
+<text class="fu" x="76" y="173" font-size="14" fill="#cbd5e1" style="animation-delay:0.55s"><tspan fill="#f97316">▸ </tspan>Migrated AngularJS → Angular 17 and microfrontends; own production debugging</text>
+
+<g class="pop" style="animation-delay:0.50s"><circle cx="40" cy="232" r="9" fill="#0b0f19" stroke="#38bdf8" stroke-width="3"/><circle cx="40" cy="232" r="3.5" fill="#38bdf8" class="pulse"/></g>
+<text class="fu" x="76" y="238" font-size="19" font-weight="700" fill="#e5e7eb" style="animation-delay:0.55s">Software Developer 1 <tspan fill="#38bdf8">@ WebOccult Technologies</tspan></text>
+<text class="m fu" x="872" y="237" font-size="12.5" fill="#8b98ad" text-anchor="end" style="animation-delay:0.60s">Aug 2022 — May 2024</text>
+<text class="m fu" x="76" y="262" font-size="12" fill="#8b98ad" style="animation-delay:0.65s">Node.js · Socket.IO · TypeScript · Next.js · React · REST APIs</text>
+<text class="fu" x="76" y="292" font-size="14" fill="#cbd5e1" style="animation-delay:0.75s"><tspan fill="#38bdf8">▸ </tspan>Real-time order sync for ~1,500 hospitality clients in the Netherlands</text>
+<text class="fu" x="76" y="317" font-size="14" fill="#cbd5e1" style="animation-delay:0.85s"><tspan fill="#38bdf8">▸ </tspan>Fixed WebSocket reliability: reconnection + persistent queue with exponential backoff</text>
+<text class="fu" x="76" y="342" font-size="14" fill="#cbd5e1" style="animation-delay:0.95s"><tspan fill="#38bdf8">▸ </tspan>Concurrent group ordering through a QR-based shared cart</text>
+<text class="fu" x="76" y="367" font-size="14" fill="#cbd5e1" style="animation-delay:1.05s"><tspan fill="#38bdf8">▸ </tspan>Next.js performance optimization</text>
+
+</svg>

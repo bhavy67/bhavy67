@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="262" height="62" viewBox="0 0 262 62" role="img" aria-label="X / Twitter: @thebhavyladani">
+<title>X / Twitter: @thebhavyladani</title>
+<desc>X / Twitter: @thebhavyladani</desc>
+<defs>
+<style>
+text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:'SF Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}}
+@keyframes fadeIn{from{opacity:0}}
+@keyframes pop{from{opacity:0;transform:scale(.6)}}
+@keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(26px,-18px)}}
+@keyframes float2{0%,100%{transform:translate(0,0)}50%{transform:translate(-30px,16px)}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes cycle{0%{opacity:0;transform:translateY(8px)}4%,22%{opacity:1;transform:translateY(0)}27%,100%{opacity:0;transform:translateY(-6px)}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes orbit{to{stroke-dashoffset:-1}}
+@keyframes sweep{from{transform:translateX(-300px)}to{transform:translateX(900px)}}
+@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes type{from{width:0}}
+@keyframes wave{to{transform:translateX(-450px)}}
+.fu{animation:fadeUp .7s cubic-bezier(.2,.7,.2,1) both}
+.fi{animation:fadeIn .8s ease both}
+.pop{animation:pop .45s cubic-bezier(.2,.9,.3,1.3) both;transform-box:fill-box;transform-origin:center}
+.blink{animation:blink 1.1s steps(1) infinite}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+.type{animation:type 1s steps(20,end) both}
+@media (prefers-reduced-motion: reduce){
+  *{animation:none!important}
+  .cyc{opacity:0} .cyc.first{opacity:1}
+  .draw{stroke-dasharray:none!important}
+}
+</style>
+
+</defs>
+
+<rect x=".5" y=".5" width="261" height="61" rx="12" fill="#111827" stroke="#243044"/>
+<rect x=".5" y=".5" width="261" height="61" rx="12" fill="none" stroke="#38bdf8" stroke-width="1.6" pathLength="1"
+      stroke-dasharray=".18 .82" style="animation:orbit 5s linear 0.2s infinite"/>
+<rect x="14" y="14" width="34" height="34" rx="9" fill="#38bdf8" fill-opacity=".16"/>
+<text x="31" y="38" font-size="18" font-weight="800" fill="#38bdf8" text-anchor="middle">X</text>
+<text class="fu" x="62" y="29" font-size="15" font-weight="700" fill="#e5e7eb" style="animation-delay:0.2s">X / Twitter</text>
+<text class="m fu" x="62" y="47" font-size="11.5" fill="#8b98ad" style="animation-delay:0.30000000000000004s">@thebhavyladani</text>
+<text x="240" y="38" font-size="17" fill="#38bdf8" text-anchor="end" class="pulse">↗</text>
+
+</svg>

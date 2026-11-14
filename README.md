@@ -1,70 +1,31 @@
 <div align="center">
+  <img src="assets/header.svg" alt="Bhavy Ladani, Full-Stack Software Engineer. Node.js, TypeScript, React, Angular, Python, SQL. Ahmedabad, India." width="100%">
+</div>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=F97316&center=true&vCenter=true&width=650&lines=Browser+fingerprints+don%27t+lie.;60%2B+tools.+Zero+backend.;Ship.+Iterate.+Repeat.;Full-stack+with+a+frontend+soul.;Building+tools+devs+actually+use.;It%27s+not+a+bug%2C+it%27s+undocumented+behavior.;One+more+console.log%E2%80%A6;Privacy-first.+Always." alt="Typing SVG" />
+<img src="assets/title-about.svg" alt="About" width="100%">
+<img src="assets/about.svg" alt="Full-stack software engineer with 4+ years of experience across the API and data layer, UI and production debugging. Focus: enterprise systems, complex business logic, performance and legacy modernization. Currently doing a PG program in Data Science and AI at IIIT Bangalore." width="100%">
 
-## 👋 About Me
+<img src="assets/title-stack.svg" alt="Tech Stack" width="100%">
+<img src="assets/stack.svg" alt="Languages: TypeScript, JavaScript, Python, SQL. Frontend: React, Next.js, Angular, RxJS, Redux, Tailwind CSS, Vite, Microfrontends. Backend: Node.js, Express, REST APIs, Socket.IO. Data: PostgreSQL, MySQL, MongoDB. Cloud and DevOps: AWS, Docker, CI/CD, Git." width="100%">
 
-I am a **Software Engineer** focused on building scalable systems for complex products.
+<img src="assets/title-work.svg" alt="Selected Work" width="100%">
 
-My work has involved enterprise applications, reusable architecture, large data, real-time workflows, performance optimization, production debugging, and modernizing legacy systems.
+<div align="center">
+  <a href="https://panchang.bhavyladani.in"><img src="assets/project-panchang.svg" alt="Parivar Panchang: offline-first Hindu panchang for web and Android, no paid backend" width="49%"></a>
+  <a href="https://metro.bhavyladani.in"><img src="assets/project-nextstop.svg" alt="NextStop: Ahmedabad Metro train times and map, web and Android" width="49%"></a>
+  <a href="https://splititt.bhavyladani.in"><img src="assets/project-splititt.svg" alt="SplitItt: offline group expense splitter with UPI pay links, Android" width="49%"></a>
+  <a href="https://lockkaro.bhavyladani.in"><img src="assets/project-lockkaro.svg" alt="LockKaro: private on-device document vault with expiry reminders, Android" width="49%"></a>
+</div>
 
-I enjoy understanding **why a system behaves the way it does**, finding the real bottleneck, and designing simpler ways to solve complex problems.
+<img src="assets/title-experience.svg" alt="Experience" width="100%">
+<img src="assets/experience.svg" alt="Software Engineer 2 at Anblicks (Jun 2024 to present): tax and pricing engine, inventory data layer, configuration-driven form framework, AngularJS to Angular 17 migration. Software Developer 1 at WebOccult Technologies (Aug 2022 to May 2024): real-time order sync for about 1,500 hospitality clients, WebSocket reliability, group ordering, Next.js performance." width="100%">
 
-Currently exploring the intersection of **Software Engineering, AI and Data**.
+<img src="assets/title-connect.svg" alt="Connect" width="100%">
 
----
+<div align="center">
+  <a href="https://bhavyladani.in"><img src="assets/btn-portfolio.svg" alt="Portfolio: bhavyladani.in" height="62"></a>
+  <a href="https://bhavycodes.medium.com"><img src="assets/btn-medium.svg" alt="Medium: bhavycodes.medium.com" height="62"></a>
+  <a href="https://x.com/thebhavyladani"><img src="assets/btn-x.svg" alt="X: @thebhavyladani" height="62"></a>
+</div>
 
-## ⚡ What I Work On
-
-Scalable Enterprise Systems
-Software Architecture
-Performance Engineering
-Large Data & Complex Workflows
-Real-time Systems
-System Design
-Production Debugging
-Application Modernization
-AI & Data
-
----
-
-### 🛠️ Tech Stack
-
-**Languages**  
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-
-**Frontend**  
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white)
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logoColor=white)
-![Material UI](https://img.shields.io/badge/Material%20UI-007FFF?style=flat-square&logo=mui&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-
-**Backend & Databases**  
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socket.io&logoColor=white)
-
-**State & Libraries**  
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
-![Zustand](https://img.shields.io/badge/Zustand-443E38?style=flat-square&logoColor=white)
-![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=flat-square&logo=reactivex&logoColor=white)
-
-**Tools & Platforms**  
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![JIRA](https://img.shields.io/badge/JIRA-0052CC?style=flat-square&logo=jira&logoColor=white)
-![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=flat-square&logo=bitbucket&logoColor=white)
-
----
+<img src="assets/footer.svg" alt="Ship. Iterate. Repeat." width="100%">
