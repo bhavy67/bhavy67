@@ -11,7 +11,8 @@ text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
 @keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(26px,-18px)}}
 @keyframes float2{0%,100%{transform:translate(0,0)}50%{transform:translate(-30px,16px)}}
 @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
-@keyframes cycle{0%{opacity:0;transform:translateY(8px)}4%,22%{opacity:1;transform:translateY(0)}27%,100%{opacity:0;transform:translateY(-6px)}}
+@keyframes cycle{0%{opacity:0;transform:translateY(8px)}3.5%,16%{opacity:1;transform:translateY(0)}20%,100%{opacity:0;transform:translateY(-6px)}}
+@keyframes dot{0%{opacity:0;transform:translateX(0)}15%{opacity:1}85%{opacity:1}100%{opacity:0;transform:translateX(var(--d))}}
 @keyframes draw{to{stroke-dashoffset:0}}
 @keyframes orbit{to{stroke-dashoffset:-1}}
 @keyframes sweep{from{transform:translateX(-300px)}to{transform:translateX(900px)}}
@@ -38,7 +39,7 @@ text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
 <g class="pop" style="animation-delay:0.00s"><circle cx="40" cy="38" r="9" fill="#0b0f19" stroke="#f97316" stroke-width="3"/><circle cx="40" cy="38" r="3.5" fill="#f97316" class="pulse"/></g>
 <text class="fu" x="76" y="44" font-size="19" font-weight="700" fill="#e5e7eb" style="animation-delay:0.05s">Software Engineer 2 <tspan fill="#f97316">@ Anblicks</tspan></text>
 <text class="m fu" x="872" y="43" font-size="12.5" fill="#8b98ad" text-anchor="end" style="animation-delay:0.10s">Jun 2024 — Present</text>
-<text class="m fu" x="76" y="68" font-size="12" fill="#8b98ad" style="animation-delay:0.15s">TypeScript · Node.js · Python · SQL · Angular 17 · React · RxJS · Microfrontends</text>
+<text class="m fu" x="76" y="68" font-size="12" fill="#8b98ad" style="animation-delay:0.15s">Node.js · Python · SQL · TypeScript · REST APIs · Angular 17 · React · RxJS · Microfrontends</text>
 <text class="fu" x="76" y="98" font-size="14" fill="#cbd5e1" style="animation-delay:0.25s"><tspan fill="#f97316">▸ </tspan>Tax &amp; pricing engine for automotive dealer-management software</text>
 <text class="fu" x="76" y="123" font-size="14" fill="#cbd5e1" style="animation-delay:0.35s"><tspan fill="#f97316">▸ </tspan>Inventory data layer serving hundreds of thousands of vehicle records</text>
 <text class="fu" x="76" y="148" font-size="14" fill="#cbd5e1" style="animation-delay:0.45s"><tspan fill="#f97316">▸ </tspan>Configuration-driven dynamic form framework reused across 7 modules</text>
@@ -47,7 +48,7 @@ text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
 <g class="pop" style="animation-delay:0.50s"><circle cx="40" cy="232" r="9" fill="#0b0f19" stroke="#38bdf8" stroke-width="3"/><circle cx="40" cy="232" r="3.5" fill="#38bdf8" class="pulse"/></g>
 <text class="fu" x="76" y="238" font-size="19" font-weight="700" fill="#e5e7eb" style="animation-delay:0.55s">Software Developer 1 <tspan fill="#38bdf8">@ WebOccult Technologies</tspan></text>
 <text class="m fu" x="872" y="237" font-size="12.5" fill="#8b98ad" text-anchor="end" style="animation-delay:0.60s">Aug 2022 — May 2024</text>
-<text class="m fu" x="76" y="262" font-size="12" fill="#8b98ad" style="animation-delay:0.65s">Node.js · Socket.IO · TypeScript · Next.js · React · REST APIs</text>
+<text class="m fu" x="76" y="262" font-size="12" fill="#8b98ad" style="animation-delay:0.65s">Node.js · Socket.IO · REST APIs · TypeScript · Next.js · React</text>
 <text class="fu" x="76" y="292" font-size="14" fill="#cbd5e1" style="animation-delay:0.75s"><tspan fill="#38bdf8">▸ </tspan>Real-time order sync for ~1,500 hospitality clients in the Netherlands</text>
 <text class="fu" x="76" y="317" font-size="14" fill="#cbd5e1" style="animation-delay:0.85s"><tspan fill="#38bdf8">▸ </tspan>Fixed WebSocket reliability: reconnection + persistent queue with exponential backoff</text>
 <text class="fu" x="76" y="342" font-size="14" fill="#cbd5e1" style="animation-delay:0.95s"><tspan fill="#38bdf8">▸ </tspan>Concurrent group ordering through a QR-based shared cart</text>

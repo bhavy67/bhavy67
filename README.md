@@ -1,12 +1,16 @@
 <div align="center">
-  <img src="assets/header.svg" alt="Bhavy Ladani, Full-Stack Software Engineer. Node.js, TypeScript, React, Angular, Python, SQL. Ahmedabad, India." width="100%">
+  <img src="assets/header.svg" alt="Bhavy Ladani, Full-Stack Software Engineer. Node.js, Python, FastAPI, PostgreSQL, MongoDB, AWS, React, Angular. Ahmedabad, India." width="100%">
 </div>
 
 <img src="assets/title-about.svg" alt="About" width="100%">
-<img src="assets/about.svg" alt="Full-stack software engineer with 4+ years of experience across the API and data layer, UI and production debugging. Focus: enterprise systems, complex business logic, performance and legacy modernization. Currently doing a PG program in Data Science and AI at IIIT Bangalore." width="100%">
+<img src="assets/about.svg" alt="Full-stack engineer with 4+ years of experience across Node.js, Python, SQL and NoSQL, cloud, and the UI. Focus: backend APIs, data modeling, real-time systems, performance and legacy modernization. Currently doing a PG program in Data Science and AI at IIIT Bangalore." width="100%">
+
+<img src="assets/title-coverage.svg" alt="Full-Stack Coverage" width="100%">
+<img src="assets/layers.svg" alt="The full request path: client (React, Next.js, Angular), API and services (Node.js, Express, FastAPI, REST, Socket.IO), data (PostgreSQL, MySQL, MongoDB), cloud and delivery (AWS, Docker, CI/CD, Git)." width="100%">
+<img src="assets/capabilities.svg" alt="Capabilities: API and backend design, databases (SQL and NoSQL), cloud and DevOps, real-time systems, performance, architecture." width="100%">
 
 <img src="assets/title-stack.svg" alt="Tech Stack" width="100%">
-<img src="assets/stack.svg" alt="Languages: TypeScript, JavaScript, Python, SQL. Frontend: React, Next.js, Angular, RxJS, Redux, Tailwind CSS, Vite, Microfrontends. Backend: Node.js, Express, REST APIs, Socket.IO. Data: PostgreSQL, MySQL, MongoDB. Cloud and DevOps: AWS, Docker, CI/CD, Git." width="100%">
+<img src="assets/stack.svg" alt="Languages: TypeScript, JavaScript, Python, SQL. Backend and APIs: Node.js, Express, FastAPI, REST, Socket.IO, auth. Databases: PostgreSQL, MySQL, MongoDB, SQL, NoSQL. Cloud and DevOps: AWS, Docker, CI/CD, Git, GitHub. Frontend: React, Next.js, Angular, RxJS, Redux, Tailwind CSS, Vite, Microfrontends. Engineering: system design, design patterns, performance tuning, production debugging." width="100%">
 
 <img src="assets/title-work.svg" alt="Selected Work" width="100%">
 
