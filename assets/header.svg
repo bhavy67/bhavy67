@@ -58,7 +58,7 @@ text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
 <text class="m cyc" x="48" y="222" font-size="14.5" fill="#38bdf8" style="animation:cycle 15s ease-in-out 9s infinite;opacity:0">Enterprise systems with complex business logic</text>
 <text class="m cyc" x="48" y="222" font-size="14.5" fill="#38bdf8" style="animation:cycle 15s ease-in-out 12s infinite;opacity:0">Building Android + web apps on the side</text>
 
-  <text class="m fi" x="48" y="278" font-size="13" fill="#8b98ad" style="animation-delay:1s">Ahmedabad, India  ·  4+ years  ·  IIIT Bangalore (Data Science &amp; AI)</text>
+  <text class="m fi" x="48" y="278" font-size="13" fill="#8b98ad" style="animation-delay:1s">Ahmedabad, India  ·  4+ years</text>
 
   <g class="fi" style="animation-delay:.3s">
     <rect x="548" y="48" width="312" height="216" rx="12" fill="#0d1424" stroke="#243044"/>

@@ -45,7 +45,7 @@ text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
 <clipPath id="k4"><rect class="type" x="32" y="196" width="172" height="24" style="animation-duration:0.90s;animation-delay:5.68s;animation-timing-function:steps(20,end)"/></clipPath>
 <clipPath id="k5"><rect class="type" x="32" y="222" width="679" height="24" style="animation-duration:1.42s;animation-delay:6.78s;animation-timing-function:steps(79,end)"/></clipPath>
 <clipPath id="k6"><rect class="type" x="32" y="256" width="112" height="24" style="animation-duration:0.58s;animation-delay:8.55s;animation-timing-function:steps(13,end)"/></clipPath>
-<clipPath id="k7"><rect class="type" x="32" y="282" width="714" height="24" style="animation-duration:1.49s;animation-delay:9.33s;animation-timing-function:steps(83,end)"/></clipPath>
+<clipPath id="k7"><rect class="type" x="32" y="282" width="335" height="24" style="animation-duration:0.70s;animation-delay:9.33s;animation-timing-function:steps(39,end)"/></clipPath>
 <text class="m" clip-path="url(#k0)" x="32" y="92" font-size="14.5" xml:space="preserve"><tspan fill="#f97316">$ </tspan><tspan fill="#e5e7eb" font-weight="600">whoami</tspan></text>
 <text class="m" clip-path="url(#k1)" x="32" y="118" font-size="13.5" fill="#cbd5e1">Full-stack engineer, 4+ years: Node.js, Python, SQL/NoSQL, cloud, and the UI on top.</text>
 <text class="m" clip-path="url(#k2)" x="32" y="152" font-size="14.5" xml:space="preserve"><tspan fill="#f97316">$ </tspan><tspan fill="#e5e7eb" font-weight="600">cat focus.txt</tspan></text>
@@ -53,9 +53,9 @@ text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
 <text class="m" clip-path="url(#k4)" x="32" y="212" font-size="14.5" xml:space="preserve"><tspan fill="#f97316">$ </tspan><tspan fill="#e5e7eb" font-weight="600">cat philosophy.txt</tspan></text>
 <text class="m" clip-path="url(#k5)" x="32" y="238" font-size="13.5" fill="#cbd5e1">understand why a system behaves the way it does, then find the real bottleneck.</text>
 <text class="m" clip-path="url(#k6)" x="32" y="272" font-size="14.5" xml:space="preserve"><tspan fill="#f97316">$ </tspan><tspan fill="#e5e7eb" font-weight="600">cat now.txt</tspan></text>
-<text class="m" clip-path="url(#k7)" x="32" y="298" font-size="13.5" fill="#cbd5e1">shipping Android + web apps on the side · PG in Data Science &amp; AI at IIIT Bangalore</text>
+<text class="m" clip-path="url(#k7)" x="32" y="298" font-size="13.5" fill="#cbd5e1">shipping Android + web apps on the side</text>
 
-<text class="m" x="32" y="332" font-size="14.5" fill="#f97316" style="animation:fadeIn .1s ease 11.18s both">$</text>
-<rect class="blink" x="50" y="318" width="9" height="17" fill="#f97316" style="animation-delay:11.18s"/>
+<text class="m" x="32" y="332" font-size="14.5" fill="#f97316" style="animation:fadeIn .1s ease 10.39s both">$</text>
+<rect class="blink" x="50" y="318" width="9" height="17" fill="#f97316" style="animation-delay:10.39s"/>
 
 </svg>

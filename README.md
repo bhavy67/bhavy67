@@ -3,7 +3,7 @@
 </div>
 
 <img src="assets/title-about.svg" alt="About" width="100%">
-<img src="assets/about.svg" alt="Full-stack engineer with 4+ years of experience across Node.js, Python, SQL and NoSQL, cloud, and the UI. Focus: backend APIs, data modeling, real-time systems, performance and legacy modernization. Currently doing a PG program in Data Science and AI at IIIT Bangalore." width="100%">
+<img src="assets/about.svg" alt="Full-stack engineer with 4+ years of experience across Node.js, Python, SQL and NoSQL, cloud, and the UI. Focus: backend APIs, data modeling, real-time systems, performance and legacy modernization." width="100%">
 
 <img src="assets/title-coverage.svg" alt="Full-Stack Coverage" width="100%">
 <img src="assets/layers.svg" alt="The full request path: client (React, Next.js, Angular), API and services (Node.js, Express, FastAPI, REST, Socket.IO), data (PostgreSQL, MySQL, MongoDB), cloud and delivery (AWS, Docker, CI/CD, Git)." width="100%">
